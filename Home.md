@@ -5,7 +5,7 @@
 * 必须安装 .Net Framework 4.6 框架。
 
 ## 适用DDNS：
-* 基于 dynv6.com 的 IPv6 地址开发。
+* 基于更新 dynv6.com 的 IPv6 地址开发。
 * 其他 DDNS 有待测试。
 
 ## 使用说明：
