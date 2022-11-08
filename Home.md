@@ -1,7 +1,8 @@
 # 欢迎来到 ddns Wiki！
 
 ## 环境说明：
-本软件作用于**64位**的 Windows 系统，基于 .Net Framework 4.6 框架。
+* Windows 7/Server 2008 R2 及以上的64位系统。
+* 必须安装 .Net Framework 4.6 框架。
 
 ## 适用DDNS：
 * 基于 dynv6.com 的 IPv6 地址开发；
